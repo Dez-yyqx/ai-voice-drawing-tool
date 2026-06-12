@@ -1,0 +1,32 @@
+:root {
+  --primary: #4f46e5;
+  --primary-light: #818cf8;
+  --bg: #1e1e2e;
+  --surface: #282840;
+  --text: #e0e0e0;
+  --text-dim: #a0a0b0;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --error: #f87171;
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+  height: 100vh;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
