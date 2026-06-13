@@ -163,3 +163,4 @@ export function parseCommand(text: string): ParseResult {
 
   return { type: 'unknown', text };
 }
+
